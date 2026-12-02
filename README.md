@@ -144,18 +144,16 @@ A curated list of the best open-source AI safety & model evaluation software, au
 
 ## SaaS / Hosted Platforms
 
+### Sector Overview & Market Dynamics
 
+The global AI safety, model evaluation, and AI security SaaS market is estimated at **$1.6B–$3.3B in 2025**, projected to surpass **$4.0B in 2026** (23%–29% CAGR), driven by enterprise GenAI adoption, agentic workflows, and regulatory mandates like the EU AI Act. The sector is **fragmented at the innovation edge**—with dozens of specialized startups competing on evals, guardrails, and red-teaming—while **moderately consolidating at the platform core** through major M&A by cybersecurity and observability incumbents (e.g., Palo Alto Networks, Dynatrace, Cisco/Splunk).
 
-* [METR (Model Evaluation & Threat Research)](https://metr.org) - Nonprofit research and evaluation organization conducting independent frontier AI risk assessments, autonomous capability evaluations, and red-teaming of AI monitoring systems.
-
-* [Lakera (Lakera Guard)](https://lakera.ai) - Real-time GenAI security and AI firewall platform protecting enterprise LLM applications against prompt injections, jailbreaks, data leakage, and toxic content.
-
-* [Patronus AI](https://patronus.ai) - Automated AI evaluation and security platform offering Lynx hallucination detection models, adversarial red-teaming, and regulatory compliance scoring.
-
-* [Braintrust](https://braintrust.dev) - End-to-end AI evaluation, prompt playground, and observability platform enabling teams to score model outputs, manage golden datasets, and gate CI/CD deployments.
-
-* [Arize AX (Arize AI)](https://arize.com) - Enterprise AI observability and LLM evaluation platform providing automated root-cause analysis, drift detection, and continuous guardrail monitoring.
-
-* [Galileo](https://rungalileo.io) - AI evaluation and observability platform featuring Luna proprietary evaluation foundation models for real-time hallucination, safety, and agent trajectory scoring.
-
-* [Protect AI (Guardian & Radar)](https://protectai.com) - End-to-end AI security platform providing model scanning, AI Bill of Materials (AI-BOM), LLM guardrails, and vulnerability management.
+| Platform | Description | Starting Price | Free Tier / Trial Limits | Company Size (Valuation / Revenue) |
+| :--- | :--- | :--- | :--- | :--- |
+| [Arize AX (Arize AI)](https://arize.com) | Enterprise AI observability and LLM evaluation platform providing automated root-cause analysis, drift detection, and continuous guardrail monitoring. | **$50/mo** (AX Pro: 50K spans/mo, 10 GB ingestion) | **$0/mo** (AX Free: 25,000 trace spans/mo, 1 GB ingestion/mo, 15-day retention) | **$915M** (Acquired by Dynatrace, Aug 2026) |
+| [Braintrust](https://braintrust.dev) | End-to-end AI evaluation, prompt playground, and observability platform enabling teams to score model outputs, manage golden datasets, and gate CI/CD deployments. | **$249/mo** (Pro: 5 GB data, 50K scores/mo) | **$0/mo** (Starter: 1 GB trace data/mo, 10,000 scores/mo, 14-day retention) | **$800M** valuation (Series B, Feb 2026) |
+| [Protect AI (Guardian & Radar)](https://protectai.com) | End-to-end AI security platform providing model scanning, AI Bill of Materials (AI-BOM), LLM guardrails, and vulnerability management. | **Enterprise NGFW credits** (Prisma AIRS; consumption per billion tokens) | **Enterprise trial** + open-source tools (ModelScan, Rebuff; no standalone SaaS free tier) | **~$700M** (Acquired by Palo Alto Networks, Jul 2025) |
+| [Patronus AI](https://patronus.ai) | Automated AI evaluation and security platform offering Lynx hallucination detection models, adversarial red-teaming, and regulatory compliance scoring. | **$10–$20 per 1,000 API calls** (Pay-as-you-go) | **$5 in free starter credits** (Self-serve developer tier) | **~$442M** est. valuation ($70M total funding; 15x YoY growth) |
+| [Lakera (Lakera Guard)](https://lakera.ai) | Real-time GenAI security and AI firewall platform protecting enterprise LLM applications against prompt injections, jailbreaks, data leakage, and toxic content. | **Custom Enterprise** (Sales-gated; Community tier is $0) | **$0/mo** (Community: 10,000 requests/mo, 8,000 tokens max prompt) | **~$300M** est. acquisition / **$100M–$250M** valuation (~$5.7M–$7.6M est. ARR) |
+| [Galileo](https://rungalileo.io) | AI evaluation and observability platform featuring Luna proprietary evaluation foundation models for real-time hallucination, safety, and agent trajectory scoring. | **$100/mo** (Pro, billed annually; $150/mo monthly) | **$0/mo** (Free: 5,000 traces/mo, unlimited users) | **$100M–$250M** pre-acquisition valuation (Acquired by Cisco/Splunk, May 2026) |
+| [METR (Model Evaluation & Threat Research)](https://metr.org) | Nonprofit research and evaluation organization conducting independent frontier AI risk assessments, autonomous capability evaluations, and red-teaming of AI monitoring systems. | **Nonprofit / Research partnerships** (No commercial SaaS tiers) | **Open-source tools & public evals** (e.g., Inspect Hawk; no commercial trial) | **Nonprofit** (Research org; no commercial valuation) |
